@@ -8,6 +8,7 @@
 
 <a target="_blank" href="https://github.com/HunggKirito"><img align="left" width="180" src="https://github.com/HunggKirito/HunggKirito/blob/main/.github/workflows/img/nanally_chibi_1.png"></a>
         <h4>🔭  I’m currently working on nothing...</h4>
+        <h4>🎓  Currently a member of ITK15 at Le Thanh Tong High School for the Gifted.
         <h4>🌱  I’m currently learning C++, HTML/CSS/JS, Python and Rust:></h4>
         <h4>🐧  Fun fact: I'm now researching about AI now!!!</h4>
         <h1>💕Nanally Colucci (OwO⁠)💕</h1>
