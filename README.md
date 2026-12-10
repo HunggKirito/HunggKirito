@@ -23,7 +23,7 @@
 
 ## **📊 Github Stats**
 <div align="center">
-  <a target="_blank" href="https://github.com/HunggKiritoo">
+  <a target="_blank" href="https://github.com/HunggKirito">
     <img width="48%" src="https://streak-stats.demolab.com?user=HunggKirito&theme=transparent&hide_border=true&background=%230D1117"/>
     <img width="48%" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=HunggKirito&show_icons=true&theme=react&hide_border=true&bg_color=0D1117&layout=compact"/>
   </a>
@@ -31,7 +31,7 @@
 
 ## 🍀 Github Commits
 <div align="center">
-  <a target="_blank" href="https://github.com/HunggKiritoo">
+  <a target="_blank" href="https://github.com/HunggKirito">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/HunggKirito/HunggKirito/output/github-snake-dark.svg" />
       <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/HunggKirito/HunggKirito/output/github-snake.svg" />
@@ -45,12 +45,12 @@
     <tr>
       <td style="width:50%; display: flex; flex-direction: column;">
           <div>
-              <a target="_blank" href="https://github.com/HunggKiritoo"><img src="https://skillicons.dev/icons?i=github&perline=8" alt="GitHub"></a>
+              <a target="_blank" href="https://github.com/HunggKirito"><img src="https://skillicons.dev/icons?i=github&perline=8" alt="GitHub"></a>
               <a target="_blank" href="https://discord.com/users/838426811129921597"><img src="https://skillicons.dev/icons?i=discord&perline=8" alt="Discord"></a>
           </div>
       </td>
       <td>
-         <a target="_blank" href="https://github.com/HunggKiritoo"><img align="right" src="https://github.com/HunggKirito/HunggKirito/blob/main/.github/workflows/img/nanally_chibi_2.png" alt="Profile Image" style="width:130px;"></a>
+         <a target="_blank" href="https://github.com/HunggKirito"><img align="right" src="https://github.com/HunggKirito/HunggKirito/blob/main/.github/workflows/img/nanally_chibi_2.png" alt="Profile Image" style="width:130px;"></a>
       </td>
     </tr>
   </table>
