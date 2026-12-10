@@ -18,12 +18,13 @@ jobs:
       contents: write
 
     steps:
-      - name: Generate Cyberpunk Snake
+      - name: Generate Snake SVG
         uses: Platane/snk/svg-only@v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/snake-cyberpunk.svg?color_snake=#00e5ff&color_dots=#101820,#123b50,#087b9e,#06b6d4,#67e8f9
+            dist/github-snake.svg?color_snake=#00e5ff&color_dots=#ebedf0,#bae6fd,#38bdf8,#0284c7,#075985
+            dist/github-snake-dark.svg?color_snake=#00e5ff&color_dots=#101820,#123b50,#087b9e,#06b6d4,#67e8f9
 
       - name: Publish Snake SVG
         uses: peaceiris/actions-gh-pages@v4
