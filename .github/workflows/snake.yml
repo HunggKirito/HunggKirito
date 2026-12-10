@@ -26,7 +26,7 @@ jobs:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
             dist/github-snake.svg
-            dist/github-snake-dark.svg?palette=github-dark
+            dist/github-snake-dark.svg?palette=github-dark&color_snake=#00e5ff&color_dots=#101820,#123b50,#087b9e,#06b6d4,#67e8f9
 
       - name: Publish Snake SVG
         uses: peaceiris/actions-gh-pages@v4
