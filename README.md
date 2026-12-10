@@ -1,5 +1,5 @@
 <div align="center"> 
-    <a target="_blank" href="https://github.com/HunggKirito"><img src="https://github.com/HunggKirito/HunggKirito/blob/main/.github/workflows/img/nanally%20banner.jpg" style="width=60%; align=center" alt=Profile Image/></a>
+    <a target="_blank" href="https://github.com/HunggKirito"><img src="https://github.com/HunggKirito/HunggKirito/blob/main/.github/workflows/img/nanally-banner.jpg" style="width=60%; align=center" alt=Profile Image/></a>
     <h2 align="center">✨Hi!👋 I'm HungQN (a.k.a HunggKirito)! Nice to meet you (～￣▽￣)～! ✨</h2>
     </a>
 </div> <br>
